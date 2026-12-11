@@ -1,0 +1,6 @@
+artifacts/
+board-models/
+*.zip
+*.onnx
+*.plan
+__pycache__/

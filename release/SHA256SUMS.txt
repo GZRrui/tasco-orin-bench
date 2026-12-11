@@ -1,0 +1,2 @@
+be4565a082d32e530954be9d2f8b32907f7a0a76963cec63f6ef8bf8a51efbb5  tasco-orin-random-g0-v0.1.0.zip
+b6c6f21824250ffbfbc46242626a4e43009e0c181af77e30b5fcecb5324db592  tasco-orin-trained-b16-v0.1.0.zip
